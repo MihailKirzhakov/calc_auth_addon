@@ -270,7 +270,7 @@ local function DrawMembers(sort, variant)
 		wtTmp:GetChildChecked("Loyalty"):GetChildChecked("Text"):SetVal("value", tostring(v.loyalty))
 		wtTmp:GetChildChecked("Comment"):GetChildChecked("Text"):SetVal("value", v.comment)
 		wtTmp:GetChildChecked("Fame"):GetChildChecked("Text"):SetVal("value", tostring(v.profit))
-		l_wtTable:Insert(l_wtTable:GetElementCount() , wtTmp)
+		l_wtTable:Insert(l_wtTable:GetElementCount() + 1, wtTmp)
 	end
 end
 
