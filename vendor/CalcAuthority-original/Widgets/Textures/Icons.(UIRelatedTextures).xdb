@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UIRelatedTextures>
+	<Items>
+		<Item>
+			<name>BARD</name>
+			<textureItem href="Bard.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>DRUID</name>
+			<textureItem href="Druid.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>ENGINEER</name>
+			<textureItem href="Engineer.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>MAGE</name>
+			<textureItem href="MAGE.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>NECROMANCER</name>
+			<textureItem href="NECROMANCER.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>PALADIN</name>
+			<textureItem href="PALADIN.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>PRIEST</name>
+			<textureItem href="PRIEST.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>PSIONIC</name>
+			<textureItem href="PSIONIC.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>STALKER</name>
+			<textureItem href="STALKER.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>WARRIOR</name>
+			<textureItem href="WARRIOR.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>WARLOCK</name>
+			<textureItem href="Warlock.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>ENUM_TabardType_None</name>
+			<textureItem href="Tabard/Tabard0.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>ENUM_TabardType_Common</name>
+			<textureItem href="Tabard/Tabard1.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>ENUM_TabardType_Champion</name>
+			<textureItem href="Tabard/Tabard2.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>ENUM_TabardType_BannerTier1</name>
+			<textureItem href="Tabard/Tabard3.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>ENUM_TabardType_BannerTier2</name>
+			<textureItem href="Tabard/Tabard4.(UISingleTexture).xdb" />
+		</Item>
+		<Item>
+			<name>ENUM_TabardType_BannerTier3</name>
+			<textureItem href="Tabard/Tabard5.(UISingleTexture).xdb" />
+		</Item>
+	</Items>
+</UIRelatedTextures>

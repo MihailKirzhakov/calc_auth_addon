@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetPanel>
+	<Name>MainPanel</Name>
+	<Priority>7000</Priority>
+	<Children>
+		<Item href="HeadWindow.(WidgetPanel).xdb" />
+		<Item href="Authors.(WidgetTextView).xdb" />
+		<Item href="WindowScroll.(WidgetPanel).xdb" />
+		<Item href="WindowScrollGuild.(WidgetPanel).xdb" />
+		<Item href="Execute.(WidgetButton).xdb" />
+		<Item href="Add.(WidgetButton).xdb" />
+		<Item href="Log.(WidgetButton).xdb" />
+		<Item href="List.(WidgetScrollableContainer).xdb" />
+		<Item href="Table.(WidgetScrollableContainer).xdb" />
+		<Item href="Header.(WidgetTextView).xdb" />
+		<Item href="Class.(WidgetButton).xdb" />
+		<Item href="Name.(WidgetButton).xdb" />
+		<Item href="Tabard.(WidgetButton).xdb" />
+		<Item href="Authority.(WidgetButton).xdb" />
+		<Item href="AuthorityFame.(WidgetButton).xdb" />
+		<Item href="AuthorityWithout.(WidgetButton).xdb" />
+		<Item href="AuthorityFameWithout.(WidgetButton).xdb" />
+		<Item href="Loyalty.(WidgetButton).xdb" />
+		<Item href="Notes.(WidgetButton).xdb" />
+		<Item href="Fame.(WidgetButton).xdb" />
+	</Children>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_CENTER</Align>
+			<Pos>0</Pos>
+			<Size>1355</Size>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_CENTER</Align>
+			<Pos>0</Pos>
+			<Size>810</Size>
+		</Y>
+	</Placement>
+	<Visible>false</Visible>
+</WidgetPanel>

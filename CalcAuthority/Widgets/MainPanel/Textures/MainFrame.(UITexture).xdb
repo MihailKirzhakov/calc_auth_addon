@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<UITexture>
+	<mipSW>-1</mipSW>
+	<mipsNumber>1</mipsNumber>
+	<generateMipChain>false</generateMipChain>
+	<type>DXT5</type>
+	<width>2048</width>
+	<height>1024</height>
+	<realWidth>1200</realWidth>
+	<realHeight>812</realHeight>
+	<disableLODControl>false</disableLODControl>
+	<alphaTex>true</alphaTex>
+	<binaryFileSize>350330</binaryFileSize>
+	<binaryFile href="MainFrame.(UITexture).bin" />
+	<sourceFile href="MainFrame.tga" />
+	<sourceFileCRC>-1954320574</sourceFileCRC>
+	<wrap>false</wrap>
+	<LocalizationInfo />
+</UITexture>

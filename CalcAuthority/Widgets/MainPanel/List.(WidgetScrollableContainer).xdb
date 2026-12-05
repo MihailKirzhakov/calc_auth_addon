@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetScrollableContainer>
+	<scrollBar href="Scroll/Scroll.(WidgetGlideScrollBar).xdb" />
+	<border href="Scroll/Border.(WidgetPanel).xdb" />
+	<Name>List</Name>
+	<Priority>0</Priority>
+	<Children>
+		<Item href="DateTimePanel/DateTimePanel.(WidgetPanel).xdb" />
+	</Children>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+			<Pos>0</Pos>
+			<HighPos>1055</HighPos>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+			<Pos>50</Pos>
+			<HighPos>80</HighPos>
+		</Y>
+	</Placement>
+	<PickChildrenOnly>true</PickChildrenOnly>
+	<IgnoreDblClick>false</IgnoreDblClick>
+</WidgetScrollableContainer>

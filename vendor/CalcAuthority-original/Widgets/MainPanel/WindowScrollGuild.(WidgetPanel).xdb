@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetPanel>
+	<Name>WindowScrollGuild</Name>
+	<Placement>
+		<X>
+			<HighPos>12</HighPos>
+		</X>
+		<Y>
+			<Pos>45</Pos>
+			<HighPos>75</HighPos>
+		</Y>
+	</Placement>
+	<Header>
+		<Prototype href="../EditorCommon/ScrollBars/ScrollBarBackground.Prototype.(WidgetPanel).xdb" />
+	</Header>
+</WidgetPanel>

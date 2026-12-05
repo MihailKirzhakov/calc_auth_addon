@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetTextView>
+	<FormatFileRef href="Text.txt" />
+	<Name>Text</Name>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+			<Pos>5</Pos>
+			<HighPos>10</HighPos>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_CENTER</Align>
+			<Size>35</Size>
+		</Y>
+	</Placement>
+	<TransparentInput>true</TransparentInput>
+	<Priority>1</Priority>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+</WidgetTextView>

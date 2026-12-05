@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetButton>
+	<Variants>
+		<Item>
+			<LayerHighlight href="ButtonUp/ButtonUpHighlight.(WidgetLayerTiledTexture).xdb" />
+			<StateNormal>
+				<LayerMain href="ButtonUp/ButtonUpNormal.(WidgetLayerTiledTexture).xdb" />
+			</StateNormal>
+			<StatePushed>
+				<LayerMain href="ButtonUp/ButtonUpPressed.(WidgetLayerTiledTexture).xdb" />
+			</StatePushed>
+			<StateDisabled>
+				<LayerMain href="ButtonUp/ButtonUpDisabled.(WidgetLayerTiledTexture).xdb" />
+			</StateDisabled>
+		</Item>
+	</Variants>
+	<Priority>10</Priority>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_CENTER</Align>
+			<Size>20</Size>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<HighPos>0</HighPos>
+			<Size>20</Size>
+		</Y>
+	</Placement>
+	<Visible>true</Visible>
+	<IgnoreDblClick>true</IgnoreDblClick>
+</WidgetButton>

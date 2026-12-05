@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<WidgetButton>
+	<Name>Arrow</Name>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<Pos>3</Pos>
+			<Size>12</Size>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_CENTER</Align>
+			<Size>12</Size>
+		</Y>
+	</Placement>
+	<IgnoreDblClick>true</IgnoreDblClick>
+	<TransparentInput>true</TransparentInput>
+	<Variants>
+		<Item>
+			<StateNormal>
+				<LayerMain href="Textures/SortArrowNone.(WidgetLayerSimpleTexture).xdb" />
+			</StateNormal>
+		</Item>
+		<Item>
+			<StateNormal>
+				<LayerMain href="Textures/SortArrowUp.(WidgetLayerSimpleTexture).xdb" />
+			</StateNormal>
+		</Item>
+		<Item>
+			<StateNormal>
+				<LayerMain href="Textures/SortArrowDown.(WidgetLayerSimpleTexture).xdb" />
+			</StateNormal>
+		</Item>
+	</Variants>
+</WidgetButton>

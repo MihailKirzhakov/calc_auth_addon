@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetButton>
+	<Variants>
+		<Item>
+			<TextFileRef href="Notes.txt" />
+			<Reaction>Notes</Reaction>
+		</Item>
+	</Variants>
+	<Name>Notes</Name>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<Pos>965</Pos>
+			<Size>180</Size>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<Pos>50</Pos>
+			<Size>30</Size>
+		</Y>
+	</Placement>
+	<Header>
+		<Prototype href="../ButtonColumnSort/ButtonColumnSort.Prototype.(WidgetButton).xdb" />
+	</Header>
+</WidgetButton>

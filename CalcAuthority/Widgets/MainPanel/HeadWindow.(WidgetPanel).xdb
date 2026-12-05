@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetPanel>
+	<Name>HeadWindow</Name>
+	<Placement>
+		<X>
+			<Size>1355</Size>
+		</X>
+		<Y>
+			<Size>810</Size>
+		</Y>
+	</Placement>
+	<Header>
+		<Prototype href="../EditorCommon/Window/Window.Prototype.(WidgetPanel).xdb" />
+	</Header>
+</WidgetPanel>

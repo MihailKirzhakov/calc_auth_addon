@@ -1,0 +1,14 @@
+# game API documentation extracted from the client (25 MB, not part of the addon)
+_docs_tmp/
+
+# one-off migration scripts
+_tmp/
+
+# release archives built from CalcAuthority/
+dist/
+
+# editor/OS noise
+.vscode/
+*.bak
+Thumbs.db
+desktop.ini

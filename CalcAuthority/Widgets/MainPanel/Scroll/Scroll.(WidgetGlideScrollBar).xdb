@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetGlideScrollBar>
+	<slider href="Slider.(WidgetGlideSlider).xdb" />
+	<decButton href="ButtonUp.(WidgetButton).xdb" />
+	<incButton href="ButtonDown.(WidgetButton).xdb" />
+	<Name>GlideScrollBar</Name>
+	<Priority>10</Priority>
+	<BackLayer href="Bar/BarBack.(WidgetLayerTiledTexture).xdb" />
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_HIGH</Align>
+			<HighPos>5</HighPos>
+			<Size>22</Size>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+			<Pos>0</Pos>
+			<HighPos>0</HighPos>
+		</Y>
+	</Placement>
+	<Visible>true</Visible>
+</WidgetGlideScrollBar>

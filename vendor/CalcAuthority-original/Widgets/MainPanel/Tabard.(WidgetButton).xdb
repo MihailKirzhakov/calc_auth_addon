@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetButton>
+	<Variants>
+		<Item>
+			<TextFileRef href="Tabard.txt" />
+			<Reaction>Tabard</Reaction>
+		</Item>
+	</Variants>
+	<Name>Tabard</Name>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<Pos>515</Pos>
+			<Size>60</Size>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<Pos>50</Pos>
+			<Size>30</Size>
+		</Y>
+	</Placement>
+	<Header>
+		<Prototype href="../ButtonColumnSort/ButtonColumnSort.Prototype.(WidgetButton).xdb" />
+	</Header>
+</WidgetButton>

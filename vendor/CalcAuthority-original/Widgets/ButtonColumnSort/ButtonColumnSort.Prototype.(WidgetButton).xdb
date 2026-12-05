@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<WidgetButton>
+	<Header>
+		<isPrototype>true</isPrototype>
+	</Header>
+	<Priority>999</Priority>
+	<Children>
+		<Item href="ButtonColumnSortArrow.(WidgetButton).xdb" />
+	</Children>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+		</Y>
+	</Placement>
+	<IgnoreDblClick>true</IgnoreDblClick>
+	<TransparentInput>false</TransparentInput>
+	<TextTag>button_label</TextTag>
+	<Variants>
+		<Item>
+			<TextFileRef href="Texts/SortButtonDefaultValue.txt" />
+			<LayerHighlight href="Textures/SortButtonHighlight.(WidgetLayerTiledTexture).xdb" />
+			<PushedOffset x="-2" y="2" />
+			<StateNormal>
+				<LayerMain href="Textures/SortButtonNormal.(WidgetLayerTiledTexture).xdb" />
+				<FormatFileRef href="Texts/SortButtonFormatNormal.txt" />
+			</StateNormal>
+			<StatePushed>
+				<LayerMain href="Textures/SortButtonPressed.(WidgetLayerTiledTexture).xdb" />
+			</StatePushed>
+			<StateDisabled>
+				<LayerMain href="Textures/SortButtonDisabled.(WidgetLayerTiledTexture).xdb" />
+				<FormatFileRef href="Texts/SortButtonFormatDisabled.txt" />
+			</StateDisabled>
+			<ReactionOnUp>true</ReactionOnUp>
+			<Reaction>button_sort_click</Reaction>
+		</Item>
+	</Variants>
+	<TextStyle>
+		<Align>ALIGNY_MIDDLE</Align>
+	</TextStyle>
+</WidgetButton>

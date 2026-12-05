@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UIAddon>
+	<Name>CalcAuthority</Name>
+	<AutoStart>false</AutoStart>
+	<userAddonInfo>
+		<name href="name.txt" />
+		<description href="desc.txt" />
+		<license href="" />
+		<sourceLink href="link.txt" />
+		<supportLink href="link.txt" />
+		<author>Фирлиан и Milten Idemax</author>
+		<version>10</version>
+		<apiVersion>17001000</apiVersion>
+		<buildTime>1786506675864</buildTime>
+		<useCommonScripts>false</useCommonScripts>
+	</userAddonInfo>
+	<ScriptFileRefs>
+		<Item href="/Mods/SampleCommon/SampleAddonBase.lua"/>
+		<Item href="Scripts/LibDnD.lua"/>
+		<Item href="Scripts/json.lua"/>
+		<Item href="Scripts/mainscript.lua"/>
+	</ScriptFileRefs>
+	<Form href="Widgets/MainForm.(WidgetForm).xdb"/>
+	<texturesGroups>
+		<Item>
+			<groupName>Common</groupName>
+			<textures href="Widgets/Textures/Icons.(UIRelatedTextures).xdb"/>
+		</Item>
+	</texturesGroups>
+</UIAddon>

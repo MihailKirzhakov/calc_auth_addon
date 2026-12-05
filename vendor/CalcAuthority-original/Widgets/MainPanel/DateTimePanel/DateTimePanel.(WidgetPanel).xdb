@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetPanel>
+	<Name>DateTimePanel</Name>
+	<Priority>7000</Priority>
+	<Children>
+		<Item href="Check.(WidgetButton).xdb" />
+		<Item href="ButtonDelete.(WidgetButton).xdb" />
+		<Item href="Text.(WidgetTextView).xdb" />
+	</Children>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+			<Pos>15</Pos>
+			<HighPos>15</HighPos>
+			<Size>245</Size>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_CENTER</Align>
+			<Size>35</Size>
+		</Y>
+	</Placement>
+	<BackLayer href="../Textures/Slot.(WidgetLayerTiledTexture).xdb" />
+</WidgetPanel>

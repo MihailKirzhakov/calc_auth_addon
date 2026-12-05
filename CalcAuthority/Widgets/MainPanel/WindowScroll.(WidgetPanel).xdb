@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetPanel>
+	<Name>WindowScroll</Name>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<Pos>267</Pos>
+		</X>
+		<Y>
+			<Pos>45</Pos>
+			<HighPos>75</HighPos>
+		</Y>
+	</Placement>
+	<Header>
+		<Prototype href="../EditorCommon/ScrollBars/ScrollBarBackground.Prototype.(WidgetPanel).xdb" />
+	</Header>
+</WidgetPanel>

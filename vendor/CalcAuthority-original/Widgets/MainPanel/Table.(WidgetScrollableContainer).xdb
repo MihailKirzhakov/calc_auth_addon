@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetScrollableContainer>
+	<scrollBar href="Scroll/Scroll.(WidgetGlideScrollBar).xdb" />
+	<border href="Scroll/Border.(WidgetPanel).xdb" />
+	<Name>Table</Name>
+	<Priority>0</Priority>
+	<Children>
+		<Item href="MemberPanel/MemberPanel.(WidgetPanel).xdb" />
+	</Children>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+			<Pos>300</Pos>
+			<HighPos>10</HighPos>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+			<Pos>50</Pos>
+			<HighPos>80</HighPos>
+		</Y>
+	</Placement>
+	<Visible>true</Visible>
+	<PickChildrenOnly>true</PickChildrenOnly>
+	<IgnoreDblClick>false</IgnoreDblClick>
+</WidgetScrollableContainer>

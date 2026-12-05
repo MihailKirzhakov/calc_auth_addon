@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WidgetPanel>
+	<Name>MemberPanel</Name>
+	<Priority>7000</Priority>
+	<Children>
+		<Item href="Name.(WidgetPanel).xdb" />
+		<Item href="OldClass.(WidgetPanel).xdb" />
+		<Item href="NewClass.(WidgetPanel).xdb" />
+		<Item href="OldTabard.(WidgetPanel).xdb" />
+		<Item href="NewTabard.(WidgetPanel).xdb" />
+		<Item href="Authority.(WidgetPanel).xdb" />
+		<Item href="AuthorityWithout.(WidgetPanel).xdb" />
+		<Item href="Loyalty.(WidgetPanel).xdb" />
+		<Item href="Comment.(WidgetPanel).xdb" />
+		<Item href="Fame.(WidgetPanel).xdb" />
+	</Children>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+			<Pos>0</Pos>
+			<HighPos>0</HighPos>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_CENTER</Align>
+			<Size>30</Size>
+		</Y>
+	</Placement>
+</WidgetPanel>
